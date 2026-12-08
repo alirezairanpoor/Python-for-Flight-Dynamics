@@ -1,0 +1,19 @@
+# PyCharm settings
+.idea/
+
+# Virtual environment
+.venv/
+
+# Jupyter / Python cache
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Windows files
+Thumbs.db
+desktop.ini
+
+# Not part of this repository (delete a line to include it)
+Day*/
+conical_scan_demo.py
+monopulse.py
